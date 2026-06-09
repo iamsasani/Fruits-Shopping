@@ -1,0 +1,17 @@
+@reference "tailwindcss";
+
+.nav{
+    @apply flex justify-between px-10 py-8;
+}
+
+.title{
+    @apply text-2xl text-[#426B1F]  font-serif;
+}
+
+.list{
+    @apply flex gap-8 text-sm text-black items-center;
+}
+
+.nav button {
+    @apply cursor-pointer;
+}
