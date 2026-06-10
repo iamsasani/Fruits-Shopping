@@ -1,7 +1,18 @@
 import Navigation from "../Main/Navigation/Navigation";
-import Product from "./product";
+import Product from "./Product";
 import "./ShoppingCart.css";
 function ShoppingCart() {
+
+    const products = [
+        {id: 1 , title: "Heiloom Tomato" , image: "./image/tomato.jpg" , price: 5.99 },
+        {id: 2 , title: "Organic ginger" , image: "./image/ginger.jpg" , price: 6.50 },
+        {id: 3 , title: "sweet onion" , image: "./image/onion.jpg" , price: 14.95 }
+    ];
+
+
+
+
+
   return (
     <div>
       <Navigation />
@@ -15,11 +26,8 @@ function ShoppingCart() {
       ;{" "}
       <div className="flex">
         <div className="  flex flex-col justify-between px-10 py-8 gap-10 ">
-          <Product />
-          <Product />
-          <Product />
-          <Product />
-          <Product />
+          {products.map(product => (<Product key={product.id} {...product} />))}
+
         </div>
         {/* product contentt */}
         <div className="w-100 p-10 h-85 rounded-4xl  border border-gray-300 bg-[#FAFAF5] mt-7">
@@ -47,13 +55,13 @@ function ShoppingCart() {
                 xmlns="http://www.w3.org/2000/svg"
                 fill="none"
                 viewBox="0 0 24 24"
-                stroke-width="1.5"
+                strokeWidth="1.5"
                 stroke="currentColor"
-                class="size-6"
+                className="size-6"
               >
                 <path
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
                   d="M17.25 8.25 21 12m0 0-3.75 3.75M21 12H3"
                 />
               </svg>
