@@ -1,0 +1,5 @@
+@reference "tailwindcss";
+
+.content{
+    @apply flex justify-between my-5;
+}

@@ -1,6 +1,12 @@
+
+import Navigation from "./Navigation/Navigation";
+import Header from "./Header/Header";
 function Main() {
   return (
+
     <main>
+      <Navigation/>
+      <Header/>
       <div className="flex ">
         <img className="ml-20 mt-30 w-80 h-100" src="./image/wegetables1.jpg" />
         <figure className="w-150 h-100 mb-50">
